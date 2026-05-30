@@ -1,14 +1,4 @@
-"""
-app.py — Trabajo Final: Visualización de Datos (MIARFID)
-Atlas del Patrimonio Mundial UNESCO
-Autor: Jordi Linares Carrasquer
 
-Dataset:
-  - UNESCO World Heritage Sites (unesco_world_heritage.csv)
-
-Librerías:
-  streamlit, pandas, numpy, plotly
-"""
 import streamlit as st
 
 # ─────────────────────────────────────────────────────────────────────────────
